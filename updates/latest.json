@@ -1,12 +1,12 @@
 {
-  "version": "1.0.3",
-  "versionCode": 4,
+  "version": "1.0.4",
+  "versionCode": 5,
   "packageName": "com.aistudio.bixrelate.kxmpzq",
-  "apkUrl": "https://github.com/thebixlabs-codes/BixRelate-Releases/releases/download/v1.0.3/bixrelate-v1.0.3-4.apk",
-  "sha256": "eb843c3d241e540fab89802b0124574a84b7b80c4be8c1e860d1dce161a25472",
+  "apkUrl": "https://github.com/thebixlabs-codes/BixRelate-Releases/releases/download/v1.0.4/bixrelate-v1.0.4-5.apk",
+  "sha256": "1f814e55a16d9c6dfed4e72e29f1de443d05590622447523a613b771d835c432",
   "signingCertSha256": "fb7ccac5020909c1c7b1c0fcaa46bdaedac8957666276b0b6e4f19b295133483",
-  "sizeBytes": 47941992,
+  "sizeBytes": 47941986,
   "mandatory": false,
-  "releaseNotes": "BixRelate 1.0.3: updater verification release. No functional changes.",
-  "publishedAt": "2026-12-20T14:46:01.357Z"
+  "releaseNotes": "BixRelate 1.0.4: improves Android updater APK signing-certificate verification, including legacy signature fallback, with expanded automated validation. This is a normal optional update.",
+  "publishedAt": "2026-12-20T21:40:50.835Z"
 }
