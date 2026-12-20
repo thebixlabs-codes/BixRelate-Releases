@@ -1,0 +1,12 @@
+{
+  "version": "1.0.1",
+  "versionCode": 2,
+  "packageName": "com.aistudio.bixrelate.kxmpzq",
+  "apkUrl": "https://github.com/thebixlabs-codes/BixRelate-Releases/releases/download/v1.0.1/bixrelate-v1.0.1-2.apk",
+  "sha256": "ec2004ecb6a4ba38fb0de1125e9db4950027c1cc6b66aa5f118812051b0c73eb",
+  "signingCertSha256": "fb7ccac5020909c1c7b1c0fcaa46bdaedac8957666276b0b6e4f19b295133483",
+  "sizeBytes": 47941981,
+  "mandatory": false,
+  "releaseNotes": "Performance improvements and bug fixes.",
+  "publishedAt": "2026-12-20T13:40:55.712Z"
+}
