@@ -1,12 +1,12 @@
 {
-  "version": "1.0.5",
-  "versionCode": 6,
+  "version": "1.0.6",
+  "versionCode": 7,
   "packageName": "com.aistudio.bixrelate.kxmpzq",
-  "apkUrl": "https://github.com/thebixlabs-codes/BixRelate-Releases/releases/download/v1.0.5/bixrelate-v1.0.5-6.apk",
-  "sha256": "e764db2762b48cdd7c74aa90ebfd1cc84a8b436fdc107d53dbf9e961516c0db6",
+  "apkUrl": "https://github.com/thebixlabs-codes/BixRelate-Releases/releases/download/v1.0.6/bixrelate-v1.0.6-7.apk",
+  "sha256": "cb6301d7989ec73d3c9dfd2250afd11ca30e47ccfc9a465f65767ee555fb8eb9",
   "signingCertSha256": "fb7ccac5020909c1c7b1c0fcaa46bdaedac8957666276b0b6e4f19b295133483",
-  "sizeBytes": 47972964,
+  "sizeBytes": 47972976,
   "mandatory": false,
-  "releaseNotes": "BixRelate v1.0.5: replaces automatic APK installation with in-app APK downloads to the device Downloads folder. Downloads are verified before completion; users manually open and install the APK. Includes updater reliability improvements.",
-  "publishedAt": "2026-12-21T08:52:33.694Z"
+  "releaseNotes": "Fixes in-app updater certificate verification and improves certificate mismatch diagnostics.",
+  "publishedAt": "2026-12-21T14:11:59.864Z"
 }
