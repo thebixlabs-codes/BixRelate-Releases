@@ -1,12 +1,12 @@
 {
-  "version": "1.0.6",
-  "versionCode": 7,
+  "version": "1.0.7",
+  "versionCode": 8,
   "packageName": "com.aistudio.bixrelate.kxmpzq",
-  "apkUrl": "https://github.com/thebixlabs-codes/BixRelate-Releases/releases/download/v1.0.6/bixrelate-v1.0.6-7.apk",
-  "sha256": "cb6301d7989ec73d3c9dfd2250afd11ca30e47ccfc9a465f65767ee555fb8eb9",
+  "apkUrl": "https://github.com/thebixlabs-codes/BixRelate-Releases/releases/download/v1.0.7/bixrelate-v1.0.7-8.apk",
+  "sha256": "cf76906430cc086927e6e49e29698d59056ff145bf8332de4116d4103c521ef5",
   "signingCertSha256": "fb7ccac5020909c1c7b1c0fcaa46bdaedac8957666276b0b6e4f19b295133483",
-  "sizeBytes": 47972976,
+  "sizeBytes": 47881580,
   "mandatory": false,
-  "releaseNotes": "Fixes in-app updater certificate verification and improves certificate mismatch diagnostics.",
-  "publishedAt": "2026-12-21T14:11:59.864Z"
+  "releaseNotes": "BixRelate v1.0.7 introduces the refreshed light-blue default theme with optional dark and system themes, alongside updater verification fixes and reliability improvements.",
+  "publishedAt": "2026-12-22T06:03:31.202Z"
 }
