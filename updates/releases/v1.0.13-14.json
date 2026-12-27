@@ -3,10 +3,27 @@
   "versionCode": 14,
   "packageName": "com.aistudio.bixrelate.kxmpzq",
   "apkUrl": "https://github.com/thebixlabs-codes/BixRelate-Releases/releases/download/v1.0.13/bixrelate-v1.0.13-14.apk",
-  "sha256": "5eef0de06c2d6ff6cb62747657aee0c9b1947365514a529b8d0c2c87ec9374a9",
+  "sha256": "cc4a66f5d16a992e2417b6f41f1c63afde4a9b34a4441b7e4b133be7f51a73da",
   "signingCertSha256": "fb7ccac5020909c1c7b1c0fcaa46bdaedac8957666276b0b6e4f19b295133483",
-  "sizeBytes": 48318472,
-  "mandatory": false,
+  "sizeBytes": 48318467,
+  "mandatory": true,
   "releaseNotes": "Performance improvements and bug fixes.",
-  "publishedAt": "2026-12-27T21:12:01.579Z"
+  "publishedAt": "2026-12-27T21:59:29.413Z",
+  "variants": {
+    "arm64-v8a": {
+      "apkUrl": "https://github.com/thebixlabs-codes/BixRelate-Releases/releases/download/v1.0.13/bixrelate-v1.0.13-14-arm64-v8a.apk",
+      "sha256": "a16329ff6cb1a8b85f966214cc92c71ef00d664a58c39e405cb21908e83ead60",
+      "sizeBytes": 16498785
+    },
+    "armeabi-v7a": {
+      "apkUrl": "https://github.com/thebixlabs-codes/BixRelate-Releases/releases/download/v1.0.13/bixrelate-v1.0.13-14-armeabi-v7a.apk",
+      "sha256": "a63bb6ce3f119246add90e732c204e54f316741eb047ce45e10b11dc0b26c8a0",
+      "sizeBytes": 11531778
+    },
+    "universal": {
+      "apkUrl": "https://github.com/thebixlabs-codes/BixRelate-Releases/releases/download/v1.0.13/bixrelate-v1.0.13-14.apk",
+      "sha256": "cc4a66f5d16a992e2417b6f41f1c63afde4a9b34a4441b7e4b133be7f51a73da",
+      "sizeBytes": 48318467
+    }
+  }
 }
